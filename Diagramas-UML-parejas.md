@@ -4,3 +4,4 @@
 
 ---
 ## Karen Cabezas
+![ADOPCION UML](https://github.com/user-attachments/assets/60530c5a-908d-4bd0-9516-bfcd2be7dab2)
