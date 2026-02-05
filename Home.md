@@ -22,7 +22,7 @@
 ## Reglas de funcionamiento
 ---
 ## Contenido
-### Entregas
+Entregas
 - [Diagramas UML individuales](Diagramas-UML-individuales)
 - [Diagramas UML en pareja](Diagramas-UML-parejas)
 
