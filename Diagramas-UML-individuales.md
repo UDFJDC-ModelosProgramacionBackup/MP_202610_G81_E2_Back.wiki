@@ -5,6 +5,6 @@
 
 ---
 ## Karen Cabezas
-<img width="1000" height="1000" alt="adopcion" src="https://github.com/user-attachments/assets/8df9db9a-c615-4c7b-9d0b-1c59be6d5f26" />
+<img width="1500" height="1300" alt="adopcion" src="https://github.com/user-attachments/assets/8df9db9a-c615-4c7b-9d0b-1c59be6d5f26" />
 
 ---
