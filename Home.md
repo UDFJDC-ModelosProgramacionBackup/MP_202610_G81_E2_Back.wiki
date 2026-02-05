@@ -16,8 +16,11 @@
 | Nombre Apellido                |      |                |
 | Nombre Apellido                |      |                 |
 | Nombre Apellido                |      |                 |
----
 
+*Líder:*
+---
+## Reglas de funcionamiento
+---
 ## Contenido
 ### Entregas
 - [Diagramas UML individuales](Diagramas-UML-individuales)
