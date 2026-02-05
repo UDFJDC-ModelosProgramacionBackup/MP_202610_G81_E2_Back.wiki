@@ -17,7 +17,8 @@
 | Nombre Apellido                |      |                 |
 | Nombre Apellido                |      |                 |
 
-**_Líder:_**
+
+Líder:
 ---
 ## Reglas de funcionamiento
 ---
