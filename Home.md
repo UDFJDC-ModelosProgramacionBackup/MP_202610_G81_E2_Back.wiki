@@ -5,10 +5,11 @@
 **Asignatura:** Modelos de Programación 020 - 81
 
 **Repositorio:** https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Back
-
-
 ---
-## Integrantes
+## Información del equipo
+ 
+
+### Integrantes
 | Nombre completo                 | Código       | Correo institucional              |
 |---------------------------------|--------------|-----------------------------------|
 | Sofia Rivera Fernandez          | 20242020224  | soriveraf@udistrital.edu.co       |
