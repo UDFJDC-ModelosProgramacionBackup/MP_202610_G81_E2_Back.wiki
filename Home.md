@@ -1,1 +1,23 @@
-Welcome to the MP_202610_G81_E2_Back wiki!
+# MODELOS DE PROGRAMACION
+
+## Información del curso
+
+**Asignatura:** Modelos de Programación 020 - 81
+**Repositorio:**
+
+
+---
+## Integrantes
+| Nombre completo                 | Código       | Correo institucional              |
+|--------------------------------|--------------|-----------------------------------|
+| Yeremy Vega Pineda             | 20242020224  | soriveraf@udistrital.edu.co       |
+| Nombre Apellido                |              |                                   |
+| Nombre Apellido                |      |                |
+| Nombre Apellido                |      |                 |
+| Nombre Apellido                |      |                 |
+---
+
+## Contenido
+### Entregas
+- [Diagramas UML individuales](Diagramas-UML-individuales)
+- [Diagramas UML en pareja](Diagramas-UML-parejas)
