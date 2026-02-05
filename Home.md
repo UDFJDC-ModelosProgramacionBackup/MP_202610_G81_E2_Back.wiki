@@ -9,8 +9,8 @@
 ---
 ## Integrantes
 | Nombre completo                 | Código       | Correo institucional              |
-|--------------------------------|--------------|-----------------------------------|
-| Yeremy Vega Pineda             | 20242020224  | soriveraf@udistrital.edu.co       |
+|---------------------------------|--------------|-----------------------------------|
+| Sofia Rivera Fernandez          | 20242020224  | soriveraf@udistrital.edu.co       |
 | Nombre Apellido                |              |                                   |
 | Nombre Apellido                |      |                |
 | Nombre Apellido                |      |                 |
