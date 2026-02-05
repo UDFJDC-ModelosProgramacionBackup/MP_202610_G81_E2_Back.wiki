@@ -16,7 +16,7 @@
 |---------------------------------|--------------|-----------------------------------|
 | Sofia Rivera Fernandez          | 20242020224  | soriveraf@udistrital.edu.co       |
 | Karen Johanna Cabezas Herrera   | 20241020127  | kjcabezash@udistrital.edu.co      |
-| Nombre Apellido                |      |                |
+| Sergio Leonardo Moreno Granado  | 20242020091  | slmorenog@udistrital.edu.co       |
 | Nombre Apellido                |      |                 |
 | Nombre Apellido                |      |                 |
 
