@@ -4,5 +4,4 @@
 
 ---
 ## Nombre
-Imagen
 ---
