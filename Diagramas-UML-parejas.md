@@ -1,5 +1,5 @@
 # DIAGRAMAS UML EN PAREJA
 ## Sofia Rivera
 <img width="1141" height="1041" alt="Class_Diagram" src="https://github.com/user-attachments/assets/5ee8a72c-9f3d-49c5-9f43-e428fe4f1e95" />
-
 ---
+## Karen Cabezas
