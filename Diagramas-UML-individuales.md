@@ -5,6 +5,6 @@
 
 ---
 ## Karen Cabezas
-<img width="1500" height="1300" alt="adopcion" src="https://github.com/user-attachments/assets/8df9db9a-c615-4c7b-9d0b-1c59be6d5f26" />
+![ADOPCION UML](https://github.com/user-attachments/assets/85ba7b9e-050a-49c7-b89c-9b091e6b54c6)
 
 ---
