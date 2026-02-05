@@ -8,7 +8,8 @@
 
 ---
 ## Información del equipo
- 
+
+**Nombre:**
 
 ### Integrantes
 | Nombre completo                 | Código       | Correo institucional              |
