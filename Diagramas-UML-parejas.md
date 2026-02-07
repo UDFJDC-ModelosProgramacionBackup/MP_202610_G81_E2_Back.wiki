@@ -5,3 +5,7 @@
 ---
 ## Karen Cabezas
 ![ADOPCION UML](https://github.com/user-attachments/assets/60530c5a-908d-4bd0-9516-bfcd2be7dab2)
+
+---
+## Sergio Moreno
+<img width="901" height="1754" alt="DiagramaCompartido" src="https://github.com/user-attachments/assets/1f1a222f-b865-4383-aec7-40d0799571df" />
