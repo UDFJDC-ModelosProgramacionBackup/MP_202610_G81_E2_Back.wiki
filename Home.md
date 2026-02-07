@@ -11,6 +11,8 @@
 
 **Nombre:**
 
+**Líder:**
+
 ### Integrantes
 | Nombre completo                 | Código       | Correo institucional              |
 |---------------------------------|--------------|-----------------------------------|
@@ -19,8 +21,7 @@
 | Sergio Leonardo Moreno Granado  | 20242020091  | slmorenog@udistrital.edu.co       |
 | Anderson Danilo Bonilla Martinez                | 20241020107     | adbonillam@udistrital.edu.co                |
 | Nombre Apellido                |      |                 |
----
-Líder:
+
 ---
 ## Reglas de funcionamiento
 ---
