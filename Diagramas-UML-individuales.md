@@ -8,3 +8,7 @@
 ![ADOPCION UML](https://github.com/user-attachments/assets/85ba7b9e-050a-49c7-b89c-9b091e6b54c6)
 
 ---
+## Sergio Moreno
+<img width="875" height="1470" alt="DiagramaDeClases" src="https://github.com/user-attachments/assets/663c66bd-58c7-4f3d-992f-8b1faee3b907" />
+
+---
