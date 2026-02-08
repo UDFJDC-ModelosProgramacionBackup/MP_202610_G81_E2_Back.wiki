@@ -9,9 +9,9 @@
 ---
 ## Información del equipo
 
-**Nombre:**
+**Nombre:** Beat a Bit Crew (BBC).
 
-**Líder:**
+**Líder:** 
 
 ### Integrantes
 | Nombre completo                 | Código       | Correo institucional              |
