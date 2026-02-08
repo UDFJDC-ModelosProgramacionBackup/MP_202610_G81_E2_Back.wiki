@@ -6,4 +6,7 @@
 - **Pet:** Representa una mascota bajo cuidado del refugio. Centraliza información de estado, compatibilidad, historial médico, vacunación y reseñas. Participa en procesos de adopción, pero no los controla.
 - **Veterinarian:** Representa al profesional veterinario asociado al refugio. Registra chequeos, administra disponibilidad y agrega entradas de vacunación para las mascotas.
 - **VaccinationRecord:** Representa el historial de vacunación de una mascota. Agrupa múltiples entradas de vacunación y permite consultar próximas dosis pendientes.
+- **VaccinationEntry:** Representa una aplicación específica de una vacuna. Registra tipo de vacuna, fecha aplicada y próxima fecha programada.
+- **MedicalEvent:** Representa un evento médico no relacionado directamente con vacunación. Incluye consultas, tratamientos o procedimientos con descripción y severidad.
+- **Review:** Representa una reseña escrita por un adoptante sobre una mascota. Permite modificar comentario y calificación.
 ### Preguntas: 
