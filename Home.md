@@ -24,6 +24,8 @@
 
 ---
 ## Reglas de funcionamiento
+**1. Puntualidad:** 
+Es obligatorio llegar puntual a clases y reuniones para evitar inconvenientes académicos y organizativos.
 ---
 ## Contenido
 Entregas
