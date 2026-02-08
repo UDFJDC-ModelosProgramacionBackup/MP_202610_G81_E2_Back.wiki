@@ -20,7 +20,7 @@
 | Karen Johanna Cabezas Herrera   | 20241020127  | kjcabezash@udistrital.edu.co      |
 | Sergio Leonardo Moreno Granado  | 20242020091  | slmorenog@udistrital.edu.co       |
 | Anderson Danilo Bonilla Martinez                | 20241020107     | adbonillam@udistrital.edu.co                |
-| Nombre Apellido                |      |                 |
+| Juan David Diaz Paez            | 20241020033  | juddiazp@udistrital.edu.co        |
 
 ---
 ## Reglas de funcionamiento
