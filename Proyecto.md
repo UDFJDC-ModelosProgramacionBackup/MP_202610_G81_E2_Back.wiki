@@ -2,4 +2,8 @@
 
 ## Diagrama UML
 ### Glosario:
+- **Shelter:** Representa al refugio como entidad administrativa. Almacena información básica del refugio y mantiene relaciones con mascotas, veterinarios, eventos y comunicaciones. No representa al sistema completo, solo al refugio como actor del dominio.
+- **Pet:** Representa una mascota bajo cuidado del refugio. Centraliza información de estado, compatibilidad, historial médico, vacunación y reseñas. Participa en procesos de adopción, pero no los controla.
+- **Veterinarian:** Representa al profesional veterinario asociado al refugio. Registra chequeos, administra disponibilidad y agrega entradas de vacunación para las mascotas.
+- **VaccinationRecord:** Representa el historial de vacunación de una mascota. Agrupa múltiples entradas de vacunación y permite consultar próximas dosis pendientes.
 ### Preguntas: 
