@@ -11,7 +11,7 @@
 
 **Nombre:** Beat a Bit Crew (BBC).
 
-**Líder:** 
+**Líder:** Sofia Rivera Fernandez
 
 ### Integrantes
 | Nombre completo                 | Código       | Correo institucional              |
