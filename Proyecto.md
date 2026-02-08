@@ -1,5 +1,7 @@
 # DESARROLLO DEL PROYECTO
 ---
 ## Diagrama UML
----
-## Documento 
+
+### Glosario:
+
+### Preguntas: 
