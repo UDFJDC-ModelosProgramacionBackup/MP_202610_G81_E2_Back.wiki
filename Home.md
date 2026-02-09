@@ -58,3 +58,6 @@ Entregas
 
 ## Desarrollo del Proyecto
 ### [Proyecto](Proyecto)
+#### Diagrama de clases del proyecto
+<img width="2055" height="1988" alt="DiagramPetProjectG2" src="https://github.com/user-attachments/assets/ef0f3147-66cb-4416-9276-b42b693b9536" />
+
