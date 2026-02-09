@@ -1,4 +1,4 @@
-# MODELOS DE PROGRAMACION
+![alt](url)# MODELOS DE PROGRAMACION
 
 ## Información del curso
 
@@ -59,5 +59,5 @@ Entregas
 ## Desarrollo del Proyecto
 ### [Proyecto](Proyecto)
 #### Diagrama de clases del proyecto
-<img width="2055" height="1988" alt="DiagramPetProjectG2" src="https://github.com/user-attachments/assets/ef0f3147-66cb-4416-9276-b42b693b9536" />
+<img alt="DiagramPetProjectG2" src="https://github.com/user-attachments/assets/0b5d81a1-3d61-460e-af72-ce1ebe4b2e54" />
 
