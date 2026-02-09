@@ -57,7 +57,5 @@ Entregas
 - [Diagramas UML en pareja](Diagramas-UML-parejas)
 
 ## Desarrollo del Proyecto
-### [Proyecto](Proyecto)
-- Diagrama de clases
-<img alt="DiagramPetProjectG2" src="https://github.com/user-attachments/assets/0b5d81a1-3d61-460e-af72-ce1ebe4b2e54" />
+[Proyecto](Proyecto)
 
