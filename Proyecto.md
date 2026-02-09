@@ -8,5 +8,25 @@
 ### Glosario:
 [Glorario.pdf](https://github.com/user-attachments/files/25172240/Glorario.pdf)
 
-### Preguntas: 
+### Preguntas:
+**Alcance general del sistema**
 
+¿La plataforma es solo web o tambien movil?
+
+¿Habrá distintos roles además de refugio, adoptante y veterinario?
+
+**Demas alcances**
+
+¿Habrá mas sedes o una mascota esta asociada a varios refugios?
+
+¿Quien puede crear eventos medicos, solo veterinarios o tambien adoptante?
+
+¿Se requiere adjuntar documentos como exámenes o recetas?
+
+¿Las notificaciones seran solo dentro de la app o tambien por correo o SMS?
+
+¿El chat debe guardar historial permanentemente?
+
+¿Se permite compartir archivos por el sistema de mensajería?
+
+¿Que nivel de privacidad requieren los datos medicos?
