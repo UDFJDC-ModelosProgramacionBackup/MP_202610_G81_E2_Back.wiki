@@ -6,6 +6,7 @@
 
 
 ### Glosario:
-[Glorario1.pdf](https://github.com/user-attachments/files/25172155/Glorario1.pdf)
+[Glorario.pdf](https://github.com/user-attachments/files/25172240/Glorario.pdf)
 
 ### Preguntas: 
+
