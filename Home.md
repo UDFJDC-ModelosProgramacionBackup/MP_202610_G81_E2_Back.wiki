@@ -1,4 +1,4 @@
-![alt](url)# MODELOS DE PROGRAMACION
+# MODELOS DE PROGRAMACION
 
 ## Información del curso
 
