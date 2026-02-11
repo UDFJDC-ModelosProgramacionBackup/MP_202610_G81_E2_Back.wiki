@@ -59,3 +59,7 @@ Entregas
 ## Desarrollo del Proyecto
 [Proyecto](Proyecto)
 
+## Entregables
+
+- Semana 1
+
