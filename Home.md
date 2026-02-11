@@ -62,4 +62,5 @@ Entregas
 ## Entregables
 
 - Semana 1
+- [Semana 2](url)
 
