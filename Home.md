@@ -25,7 +25,7 @@
 | Juan David Diaz Paez            | 20241020033  | juddiazp@udistrital.edu.co        |
 
 ---
-# Contenido
+### Contenido
 
 ## Entregables
 
