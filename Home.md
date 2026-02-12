@@ -25,8 +25,7 @@
 | Juan David Diaz Paez            | 20241020033  | juddiazp@udistrital.edu.co        |
 
 ---
-## Desarrollo del Proyecto
-[Proyecto](Proyecto)
+# Contenido
 
 ## Entregables
 
@@ -34,6 +33,14 @@
 - [Semana 2](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Back/wiki/Semana2%E2%80%90Entregables)
 
 ---
+## Desarrollo del Proyecto
+[Proyecto](Proyecto)
+
+# Entregas del proyecto
+- [Diagramas UML individuales](Diagramas-UML-individuales)
+- [Diagramas UML en pareja](Diagramas-UML-parejas)
+---
+
 ## Reglas de funcionamiento
 **1. Puntualidad:** 
 
@@ -59,10 +66,5 @@
 - Cada commit debe incluir una descripción clara del objetivo del código o documento subido.
 - Los trabajos deben realizarse con dedicación y calidad, evitando soluciones hechas “por salir del paso”. Se hará revisión grupal antes de cada entrega.
 - Si se utiliza ChatGPT u otra herramienta de apoyo, el integrante debe entender lo que entrega, de modo que pueda modificarlo o corregirlo si es necesario, sin rehacer todo desde cero.
----
-## Contenido
-Entregas
-- [Diagramas UML individuales](Diagramas-UML-individuales)
-- [Diagramas UML en pareja](Diagramas-UML-parejas)
 ---
 
