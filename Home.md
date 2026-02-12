@@ -25,6 +25,15 @@
 | Juan David Diaz Paez            | 20241020033  | juddiazp@udistrital.edu.co        |
 
 ---
+## Desarrollo del Proyecto
+[Proyecto](Proyecto)
+
+## Entregables
+
+- Semana 1
+- [Semana 2](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Back/wiki/Semana2%E2%80%90Entregables)
+
+---
 ## Reglas de funcionamiento
 **1. Puntualidad:** 
 
@@ -55,12 +64,5 @@
 Entregas
 - [Diagramas UML individuales](Diagramas-UML-individuales)
 - [Diagramas UML en pareja](Diagramas-UML-parejas)
-
-## Desarrollo del Proyecto
-[Proyecto](Proyecto)
-
-## Entregables
-
-- Semana 1
-- [Semana 2](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Back/wiki/Semana2%E2%80%90Entregables)
+---
 
