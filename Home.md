@@ -62,5 +62,5 @@ Entregas
 ## Entregables
 
 - Semana 1
-- [Semana 2](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Back/wiki/Semana-2-Entregables)
+- [Semana 2](Entregables-Semana-2)
 
