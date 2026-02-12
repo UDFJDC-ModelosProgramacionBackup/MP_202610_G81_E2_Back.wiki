@@ -25,7 +25,7 @@
 | Juan David Diaz Paez            | 20241020033  | juddiazp@udistrital.edu.co        |
 
 ---
-### Contenido
+# Contenido
 
 ## Entregables
 
@@ -36,7 +36,7 @@
 ## Desarrollo del Proyecto
 [Proyecto](Proyecto)
 
-# Entregas del proyecto
+## Entregas del proyecto
 - [Diagramas UML individuales](Diagramas-UML-individuales)
 - [Diagramas UML en pareja](Diagramas-UML-parejas)
 ---
