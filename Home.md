@@ -26,12 +26,6 @@
 
 ---
 # Contenido
-
-## Entregables
-
-- Semana 1
-- [Semana 2](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Back/wiki/Semana2%E2%80%90Entregables)
-
 ---
 ## Desarrollo del Proyecto
 [Proyecto](Proyecto)
