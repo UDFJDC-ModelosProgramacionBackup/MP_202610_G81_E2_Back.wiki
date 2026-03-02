@@ -33,25 +33,25 @@
 
 
 ## Entidades
-|**Entidad**|**Responsable de implementación**|
-|-----------|---------------------------------|
-|UserEntity| |
-|AdopterEntity| |
-|MessageEntity| |
-|NotificationEntity| |
-|ShelterEntity|Sergio Moreno|
-|VeterinarianEntity|Sergio Moreno|
-|VetSpecialityEntity|Sergio Moreno|
-|ShelterEntity|Sergio Moreno|
-|ShelterMedia|Sergio Moreno|
-|PetEntity|Juan David Diaz|
-|PetMediaEntity|Juan David Diaz|
-|MedicalHistoryEntity|Juan David Diaz|
-|MedicalEnventEntity|Juan David Diaz|
-|VaccineEntryEntity|Juan David Diaz|
-|AdoptionProcessEntity|Karen Cabezas|
-|AdoptionRequestEntity|Karen Cabezas|
-|TrialCohabitationEntity|Karen Cabezas|
-|AdoptionEntity|Sofia Rivera|
-|ReturnCaseEntity|Sofia Rivera|
-|ReviewEntity|Sofia Rivera|
+|**Entidad**            |**Responsable de implementación**|
+|-----------------------|---------------------------------|
+|UserEntity             |Anderson Bonilla                 |
+|AdopterEntity          |Anderson Bonilla                 |
+|MessageEntity          |Anderson Bonilla                 |
+|NotificationEntity     |Anderson Bonilla                 |
+|ShelterEntity          |Sergio Moreno                    |
+|VeterinarianEntity     |Sergio Moreno                    |
+|VetSpecialityEntity    |Sergio Moreno                    |
+|ShelterEntity          |Sergio Moreno                    |
+|ShelterMedia           |Sergio Moreno                    |
+|PetEntity              |Juan David Diaz                  |
+|PetMediaEntity         |Juan David Diaz                  |
+|MedicalHistoryEntity   |Juan David Diaz                  |
+|MedicalEnventEntity    |Juan David Diaz                  |
+|VaccineEntryEntity     |Juan David Diaz                  |
+|AdoptionProcessEntity  |Karen Cabezas                    |
+|AdoptionRequestEntity  |Karen Cabezas                    |
+|TrialCohabitationEntity|Karen Cabezas                    |
+|AdoptionEntity         |Sofia Rivera                     |
+|ReturnCaseEntity       |Sofia Rivera                     |
+|ReviewEntity           |Sofia Rivera                     |
