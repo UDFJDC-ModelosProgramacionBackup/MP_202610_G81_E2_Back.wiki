@@ -30,3 +30,5 @@
 ¿Se permite compartir archivos por el sistema de mensajería?
 
 ¿Que nivel de privacidad requieren los datos medicos?
+
+
