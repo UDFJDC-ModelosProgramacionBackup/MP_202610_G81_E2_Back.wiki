@@ -39,16 +39,16 @@
 |AdopterEntity| |
 |MessageEntity| |
 |NotificationEntity| |
-|ShelterEntity|  |
-|VeterinarianEntity| |
-|VetSpecialityEntity| |
-|ShelterEntity| |
-|ShelterMedia| |
-|PetEntity| |
-|PetMediaEntity| |
-|MedicalHistoryEntity| |
-|MedicalEnventEntity| |
-|VaccineEntryEntity| |
+|ShelterEntity|Sergio Moreno|
+|VeterinarianEntity|Sergio Moreno|
+|VetSpecialityEntity|Sergio Moreno|
+|ShelterEntity|Sergio Moreno|
+|ShelterMedia|Sergio Moreno|
+|PetEntity|Juan David Diaz|
+|PetMediaEntity|Juan David Diaz|
+|MedicalHistoryEntity|Juan David Diaz|
+|MedicalEnventEntity|Juan David Diaz|
+|VaccineEntryEntity|Juan David Diaz|
 |AdoptionProcessEntity|Karen Cabezas|
 |AdoptionRequestEntity|Karen Cabezas|
 |TrialCohabitationEntity|Karen Cabezas|
