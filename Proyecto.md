@@ -32,3 +32,26 @@
 ¿Que nivel de privacidad requieren los datos medicos?
 
 
+## Entidades
+|**Entidad**|**Responsable de implementación**|
+|-----------|---------------------------------|
+|UserEntity| |
+|AdopterEntity| |
+|MessageEntity| |
+|NotificationEntity| |
+|ShelterEntity|  |
+|VeterinarianEntity| |
+|VetSpecialityEntity| |
+|ShelterEntity| |
+|ShelterMedia| |
+|PetEntity| |
+|PetMediaEntity| |
+|MedicalHistoryEntity| |
+|MedicalEnventEntity| |
+|VaccineEntryEntity| |
+|AdoptionProcessEntity| |
+|AdoptionRequestEntity| |
+|TrialCohabitationEntity||
+|AdoptionEntity|Sofia Rivera|
+|ReturnCaseEntity|Sofia Rivera|
+|ReviewEntity|Sofia Rivera|
