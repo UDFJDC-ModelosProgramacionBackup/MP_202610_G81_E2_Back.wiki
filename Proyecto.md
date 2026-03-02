@@ -49,9 +49,9 @@
 |MedicalHistoryEntity| |
 |MedicalEnventEntity| |
 |VaccineEntryEntity| |
-|AdoptionProcessEntity| |
-|AdoptionRequestEntity| |
-|TrialCohabitationEntity||
+|AdoptionProcessEntity|Karen Cabezas|
+|AdoptionRequestEntity|Karen Cabezas|
+|TrialCohabitationEntity|Karen Cabezas|
 |AdoptionEntity|Sofia Rivera|
 |ReturnCaseEntity|Sofia Rivera|
 |ReviewEntity|Sofia Rivera|
