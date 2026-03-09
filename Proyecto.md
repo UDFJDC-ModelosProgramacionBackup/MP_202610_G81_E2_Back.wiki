@@ -60,7 +60,7 @@
 Ejemplo.
 #UserEntity
 |Entidad/Asociacion|Metodo|Regla|Responsable|
-|------|-----|----|----|---|
+|------|-----|----|----|
 | |createUser()| | |
 | |updateUser()| | |
 | |deleteUser()| | |
