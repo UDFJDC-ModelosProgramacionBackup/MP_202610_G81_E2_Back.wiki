@@ -55,23 +55,3 @@
 |AdoptionEntity         |Sofia Rivera                     |
 |ReturnCaseEntity       |Sofia Rivera                     |
 |ReviewEntity           |Sofia Rivera                     |
-
-# Reglas de Negocio.
-
-## **UserService**
-|Metodo|Regla|
-|-----|----|
-|createUser()| |
-|serchUser()| |
-|serchUsers()| |
-|updateUser()| |
-|deleteUser()| |
-
-## **AdopterService**
-|Metodo|Regla|
-|-----|----|
-|createUser()| |
-|serchUser()| |
-|serchUsers()| |
-|updateUser()| |
-|deleteUser()| |
