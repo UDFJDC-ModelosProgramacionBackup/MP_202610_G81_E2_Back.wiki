@@ -1,5 +1,5 @@
 # userService()
-Responsable: Anderson Bonilla
+**Responsable:** Anderson Bonilla
 |Método|Regla|
 |-----|----|
 |createUser()| |
@@ -9,7 +9,7 @@ Responsable: Anderson Bonilla
 |deleteUser()| |
 
 # adopterService()
-Responsable: Anderson Bonilla
+**Responsable:** Anderson Bonilla
 |Método|Regla|
 |-----|----|
 |createAdopter()| |
@@ -29,7 +29,7 @@ Responsable: Anderson Bonilla
 | `deleteShelter()` | Restricción: No se puede eliminar un refugio que tenga mascotas (`PetEntity`) registradas o procesos de adopción activos. |
 
 # veterinarianService()
-Responsable: Sergio Moreno
+**Responsable:** Sergio Moreno
 
 | Método | Regla |
 | :--- | :--- |
@@ -39,7 +39,7 @@ Responsable: Sergio Moreno
 | `deleteVeterinarian()` | Restricción: No se puede eliminar si es el médico responsable de una historia clínica (`MedicalHistoryEntity`) o tiene eventos médicos pendientes. |
 
 # specialityService()
-Responsable: Sergio Moreno
+**Responsable:** Sergio Moreno
 
 | Método | Regla |
 | :--- | :--- |
