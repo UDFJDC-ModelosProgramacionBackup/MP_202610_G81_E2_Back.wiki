@@ -55,3 +55,11 @@
 |AdoptionEntity         |Sofia Rivera                     |
 |ReturnCaseEntity       |Sofia Rivera                     |
 |ReviewEntity           |Sofia Rivera                     |
+
+## Reglas de Negocio.
+Ejemplo.
+#UserEntity
+|Metodo|Regla|
+|createUser()| |
+|updateUser()| |
+|deleteUser()| |
