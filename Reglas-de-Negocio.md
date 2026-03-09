@@ -1,22 +1,22 @@
 # userService()
 **Responsable:** Anderson Bonilla
-|Método|Regla|
-|-----|----|
-|createUser()| |
-|serchUser()| |
-|serchUsers()| |
-|updateUser()| |
-|deleteUser()| |
+| Método | Regla |
+| :---  | :--- |
+| `createUser()`   | |
+| `searchUser()`   | |
+| `searchUsers()`  | |
+| `updateUser()`   | |
+| `deleteUser()`   | |
 
 # adopterService()
 **Responsable:** Anderson Bonilla
-|Método|Regla|
-|-----|----|
-|createAdopter()| |
-|serchAdopter()| |
-|serchAdopters()| |
-|updateAdopter()| |
-|deleteAdopter()| |
+| Método | Regla |
+| :--- | :--- |
+| `createAdopter()`  | |
+| `searchAdopter()`  | |
+| `searchAdopters()` | |
+| `updateAdopter()`  | |
+| `deleteAdopter()`  | |
 
 # shelterService()
 **Responsable:** Sergio Moreno
