@@ -56,10 +56,10 @@
 |ReturnCaseEntity       |Sofia Rivera                     |
 |ReviewEntity           |Sofia Rivera                     |
 
-## Reglas de Negocio.
+# Reglas de Negocio.
 Ejemplo.
 
-**#UserService**
+##**UserService**
 |Metodo|Regla|
 |-----|----|
 |createUser()| |
