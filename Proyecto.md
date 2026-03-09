@@ -63,5 +63,7 @@ Ejemplo.
 |Metodo|Regla|
 |-----|----|
 |createUser()| |
+|serchUser()| |
+|serchUsers()| |
 |updateUser()| |
 |deleteUser()| |
