@@ -1,4 +1,4 @@
-# userService()
+# userService() - Anderson Bonilla
 |Metodo|Regla|
 |-----|----|
 |createUser()| |
@@ -7,7 +7,7 @@
 |updateUser()| |
 |deleteUser()| |
 
-# adopterService()
+# adopterService() - Anderson Bonilla
 |Metodo|Regla|
 |-----|----|
 |createAdopter()| |
