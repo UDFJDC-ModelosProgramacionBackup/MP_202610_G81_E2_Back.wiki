@@ -10,9 +10,9 @@
 # adopterService()
 |Metodo|Regla|
 |-----|----|
-|createUser()| |
-|serchUser()| |
-|serchUsers()| |
-|updateUser()| |
-|deleteUser()| |
+|createAdopter()| |
+|serchAdopter()| |
+|serchAdopters()| |
+|updateAdopter()| |
+|deleteAdopter()| |
 
