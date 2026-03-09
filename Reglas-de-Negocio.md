@@ -1,4 +1,5 @@
 # userService()
+Responsable: Anderson Bonilla
 |Metodo|Regla|
 |-----|----|
 |createUser()| |
@@ -8,6 +9,7 @@
 |deleteUser()| |
 
 # adopterService()
+Responsable: Anderson Bonilla
 |Metodo|Regla|
 |-----|----|
 |createAdopter()| |
