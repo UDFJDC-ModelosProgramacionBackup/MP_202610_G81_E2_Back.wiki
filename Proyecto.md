@@ -60,6 +60,7 @@
 Ejemplo.
 #UserEntity
 |Metodo|Regla|
+|------|-----|
 |createUser()| |
 |updateUser()| |
 |deleteUser()| |
