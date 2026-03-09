@@ -58,9 +58,10 @@
 
 ## Reglas de Negocio.
 Ejemplo.
-#UserEntity
-|Entidad/Asociacion|Metodo|Regla|Responsable|
-|------|-----|----|----|
-| |createUser()| | |
-| |updateUser()| | |
-| |deleteUser()| | |
+
+**#UserService**
+|Metodo|Regla|
+|-----|----|
+|createUser()| |
+|updateUser()| |
+|deleteUser()| |
