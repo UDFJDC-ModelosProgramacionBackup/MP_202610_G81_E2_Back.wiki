@@ -57,9 +57,17 @@
 |ReviewEntity           |Sofia Rivera                     |
 
 # Reglas de Negocio.
-Ejemplo.
 
 ## **UserService**
+|Metodo|Regla|
+|-----|----|
+|createUser()| |
+|serchUser()| |
+|serchUsers()| |
+|updateUser()| |
+|deleteUser()| |
+
+## **AdopterService**
 |Metodo|Regla|
 |-----|----|
 |createUser()| |
