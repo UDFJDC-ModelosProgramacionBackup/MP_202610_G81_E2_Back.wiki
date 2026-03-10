@@ -1,82 +1,75 @@
 # DESARROLLO DEL PROYECTO
 
 ## Diagrama UML
-
 <img alt="DiagramPetProjectG2" src="https://github.com/user-attachments/assets/485bba43-abe7-4d27-acfd-8b9a06d1c33c" />
 
+### Recursos y Documentación
+* [Glosario de Términos (PDF)](https://github.com/user-attachments/files/25172240/Glorario.pdf)
 
-### Glosario:
-[Glorario.pdf](https://github.com/user-attachments/files/25172240/Glorario.pdf)
+---
 
-### Preguntas:
-**Alcance general del sistema**
+## Definición de Alcance y Preguntas Clave
 
-¿La plataforma es solo web o tambien movil?
+* **(Respecto de la plataforma):** ¿La aplicación será exclusivamente web o contará con una versión móvil nativa/híbrida?
+* **(Respecto de los roles):** ¿Existen roles administrativos o de auditoría adicionales a los perfiles de Refugio, Adoptante y Veterinario?
 
-¿Habrá distintos roles además de refugio, adoptante y veterinario?
+* **(Respecto de las sedes):** ¿El sistema debe soportar múltiples sedes por refugio o la relación Mascota-Refugio es estricta de 1:1?
+* **(Respecto de la documentación):** ¿Es necesario el almacenamiento de archivos binarios (PDF/Imágenes) para exámenes médicos y recetas?
 
-**Demas alcances**
+* **(Respecto de los permisos):** ¿Quiénes están autorizados para crear eventos en la historia clínica? (¿Solo Veterinarios o también Adoptantes en casos específicos?)
+* **(Respecto de la seguridad y privacidad):** ¿Qué niveles de acceso se definirán para la consulta de datos médicos sensibles?
 
-¿Habrá mas sedes o una mascota esta asociada a varios refugios?
+* **(Respecto de las notificaciones):** ¿La arquitectura soportará integración con servicios externos de mensajería (SMTP/Email, SMS) o se limitará a notificaciones internas (Push/In-app)?
+* **(Respecto de la persistencia de la App):** ¿Se requiere un historial de mensajería permanente o una purga periódica de datos?
+* **(Respecto de los archivos):** ¿El sistema de chat debe permitir la transferencia de archivos adjuntos?
 
-¿Quien puede crear eventos medicos, solo veterinarios o tambien adoptante?
-
-¿Se requiere adjuntar documentos como exámenes o recetas?
-
-¿Las notificaciones seran solo dentro de la app o tambien por correo o SMS?
-
-¿El chat debe guardar historial permanentemente?
-
-¿Se permite compartir archivos por el sistema de mensajería?
-
-¿Que nivel de privacidad requieren los datos medicos?
-
+---
 
 ## Distribución de Responsabilidades por Entidad
 
-### **Responsable:** Anderson Bonilla
-| **Entidad** | **Descripción** |
+### Responsable: Anderson Bonilla
+| Entidad | Descripción |
 | :--- | :--- |
-| `UserEntity` | Gestión de usuarios base del sistema. |
-| `AdopterEntity` | Perfiles específicos para adoptantes. |
-| `MessageEntity` | Sistema de mensajería interna. |
-| `NotificationEntity` | Gestión de alertas y notificaciones. |
+| `UserEntity` | Gestión de cuentas de usuario y credenciales. |
+| `AdopterEntity` | Datos demográficos y perfiles de adoptantes. |
+| `MessageEntity` | Registro de intercambio de mensajes entre usuarios. |
+| `NotificationEntity` | Gestión de alertas y logs de notificaciones. |
 
 ---
 
-### **Responsable:** Sergio Moreno
-| **Entidad** | **Descripción** |
+### Responsable: Sergio Moreno
+| Entidad | Descripción |
 | :--- | :--- |
-| `ShelterEntity` | Gestión de refugios y fundaciones. |
-| `VeterinarianEntity` | Perfiles de médicos veterinarios. |
-| `VetSpecialityEntity` | Catálogo de especialidades médicas. |
-| `ShelterMedia` | Galería y recursos multimedia del refugio. |
+| `ShelterEntity` | Datos administrativos y de localización de refugios. |
+| `VeterinarianEntity` | Registro profesional y vinculación de veterinarios. |
+| `VetSpecialityEntity` | Maestro de especialidades del sector veterinario. |
+| `ShelterMedia` | Almacenamiento de recursos multimedia institucionales. |
 
 ---
 
-### **Responsable:** Juan David Diaz
-| **Entidad** | **Descripción** |
+### Responsable: Juan David Diaz
+| Entidad | Descripción |
 | :--- | :--- |
-| `PetEntity` | Registro principal de mascotas. |
-| `PetMediaEntity` | Fotos y videos de las mascotas. |
-| `MedicalHistoryEntity` | Historias clínicas centralizadas. |
-| `MedicalEventEntity` | Eventos, citas y chequeos médicos. |
-| `VaccineEntryEntity` | Registro de esquema de vacunación. |
+| `PetEntity` | Registro biográfico y estado de mascotas. |
+| `PetMediaEntity` | Repositorio de imágenes y videos de mascotas. |
+| `MedicalHistoryEntity` | Expediente clínico único por mascota. |
+| `MedicalEventEntity` | Registro de consultas y procedimientos médicos. |
+| `VaccineEntryEntity` | Seguimiento del protocolo de vacunación. |
 
 ---
 
-### **Responsable:** Karen Cabezas
-| **Entidad** | **Descripción** |
+### Responsable: Karen Cabezas
+| Entidad | Descripción |
 | :--- | :--- |
-| `AdoptionRequestEntity` | Solicitudes iniciales de adopción. |
-| `AdoptionProcessEntity` | Seguimiento de las etapas de adopción. |
-| `TrialCohabitationEntity` | Gestión del periodo de prueba en hogares. |
+| `AdoptionRequestEntity` | Gestión de formularios y solicitudes de adopción. |
+| `AdoptionProcessEntity` | Orquestación de estados del proceso de adopción. |
+| `TrialCohabitationEntity` | Registro y seguimiento del periodo de convivencia temporal. |
 
 ---
 
-### **Responsable:** Sofia Rivera
-| **Entidad** | **Descripción** |
+### Responsable: Sofia Rivera
+| Entidad | Descripción |
 | :--- | :--- |
-| `AdoptionEntity` | Registro final de adopciones exitosas. |
-| `ReturnCaseEntity` | Gestión de casos de devolución de mascotas. |
-| `ReviewEntity` | Sistema de calificaciones y reseñas. |
+| `AdoptionEntity` | Registro formal de finalización de adopción. |
+| `ReturnCaseEntity` | Documentación y motivos de devolución de mascotas. |
+| `ReviewEntity` | Gestión de retroalimentación y calificaciones del servicio. |
