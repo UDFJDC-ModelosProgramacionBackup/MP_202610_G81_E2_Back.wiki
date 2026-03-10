@@ -13,8 +13,6 @@
 ### Desarrollo
 * [[Proyecto]]
 * **[[Reglas de Negocio]]**
-  * `userService()`
-  * `adopterService()`
 
 ---
 
