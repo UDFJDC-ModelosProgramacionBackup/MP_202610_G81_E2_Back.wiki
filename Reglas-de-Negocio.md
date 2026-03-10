@@ -90,9 +90,9 @@
 
 #ReviewService()
 **Responsable:* Sofia Rivera.
-|Método|Regla|
-| :--- | :-- |
-|createReview()|1. El objeto Review no puede ser ˋnullˋ.<br>2. Debe existir un AdoptionProcess asociado a la Review. <br>3. La calificación o evaluación debe tener un valor válido.<br>4. Se guarda la review en la base de datos.|
+| Método | Regla |
+| :----- | :---- |
+| createReview() | 1. El objeto Review no puede ser ˋnullˋ.<br>2. Debe existir un AdoptionProcess asociado a la Review. <br>3. La calificación o evaluación debe tener un valor válido.<br>4. Se guarda la review en la base de datos. |
 |searchReviews()|1. Se obtiene todas las reviews almacenadas.<br>2. Si no existen se retorna una lista vacía.|
 |searchReview()|1. El ID no puede ser ˋnullˋ.<br>2. Debe existir una Review con ese id.<br>3. Si no existe se lanza una excepción.|
 |updateReview()|1. El ID no puede ser ˋnullˋ.<br>2. Debe existir una Review con ese id.<br>3. El objeto Review recibido no puede ser ˋnullˋ.<br>4. Solo se actualizan los atributos propios de la Review como comentario o calificación.<br>5. Se guarda la actualización en la base de datos.|
