@@ -12,7 +12,7 @@
 
 ### Desarrollo
 * [[Proyecto]]
-* **[[Reglas de Negocio]]**
+* [[Reglas de Negocio]]
 
 ---
 
