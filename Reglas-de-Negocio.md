@@ -72,11 +72,11 @@
 **Responsable:** Sofia Rivera
 | Método | Regla |
 | :--- | :--- |
-| `createAdoption()` | |
-| `searchAdoption()` | |
-| `searchAdoptions()` | |
-| `updateAdoption()` | |
-| `deleteAdoption()` | |
+| `createAdoption()` |1. La adopción no puede ser `null`.<br>2. La solicitud de adopción debe existir.<br>3. La mascota asociada debe existir.<br>4.El adoptante debe existir.<br>5. La adopcion se guarda en el sistema.|
+| `searchAdoption()` |1. El id no puede ser `null`.<br>2. La adopción con ese id debe de existir.<br>3. Si no existe, lanza excepción. |
+| `searchAdoptions()` |1. Retorna la lista de adopciones registradas.<br>2. Si no hay adopciones, retorna una lista vacía. |
+| `updateAdoption()` |1. El id no puede ser `null`.<br>2. La adopción debe exisitir antes de actualizar.<br>3. Los datos nuevos no pueden ser `null`<br>4. Se actualiza la información de adopción. |
+| `deleteAdoption()` |1. El id no puede ser `null`<br>2. La adopción debe existir para poder eliminarla.<br>3. Si existe, se elimina del sistema. |
 
 # shelterService()
 **Responsable:** Sergio Moreno
