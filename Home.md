@@ -26,14 +26,8 @@
 
 ---
 
-## Contenido
-
-### Desarrollo del Proyecto
+## Desarrollo del Proyecto
 * [Documentación técnica del Proyecto](Proyecto)
-
-### Entregas del proyecto
-* [Diagramas UML individuales](Diagramas-UML-individuales)
-* [Diagramas UML en pareja](Diagramas-UML-parejas)
 
 ---
 
