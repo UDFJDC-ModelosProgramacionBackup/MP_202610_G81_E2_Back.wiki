@@ -88,7 +88,7 @@
 |updateReturnCase()|1. El id no puede ser ˋnullˋ.<br>2. Debe existir un ReturnCase con ese id.<br>3. El bjeto ReturnCase recibido no puede ser null.<br>4. Solo se actualizan los atributos propios de retorno como fecha, razón o detalles.<br>5. Se guarda la actualización en la base de datos.|
 |deleteReturnCase()|1.El id no puede ser ˋnullˋ<br>2. Debe existir un ReturnCase con ese id<br>3. Si el ReturnCase tiene relaciones dependientes no se puede eliminar.<br>4. Si no tiene dependencias se elimina el registro de la base de datos.|
 
-#ReviewService()
+# ReviewService()
 **Responsable:** Sofia Rivera.
 | Método | Regla |
 | :----- | :---- |
