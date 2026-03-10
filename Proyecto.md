@@ -32,26 +32,51 @@
 ¿Que nivel de privacidad requieren los datos medicos?
 
 
-## Entidades
-|**Entidad**            |**Responsable de implementación**|
-|-----------------------|---------------------------------|
-|UserEntity             |Anderson Bonilla                 |
-|AdopterEntity          |Anderson Bonilla                 |
-|MessageEntity          |Anderson Bonilla                 |
-|NotificationEntity     |Anderson Bonilla                 |
-|ShelterEntity          |Sergio Moreno                    |
-|VeterinarianEntity     |Sergio Moreno                    |
-|VetSpecialityEntity    |Sergio Moreno                    |
-|ShelterEntity          |Sergio Moreno                    |
-|ShelterMedia           |Sergio Moreno                    |
-|PetEntity              |Juan David Diaz                  |
-|PetMediaEntity         |Juan David Diaz                  |
-|MedicalHistoryEntity   |Juan David Diaz                  |
-|MedicalEnventEntity    |Juan David Diaz                  |
-|VaccineEntryEntity     |Juan David Diaz                  |
-|AdoptionProcessEntity  |Karen Cabezas                    |
-|AdoptionRequestEntity  |Karen Cabezas                    |
-|TrialCohabitationEntity|Karen Cabezas                    |
-|AdoptionEntity         |Sofia Rivera                     |
-|ReturnCaseEntity       |Sofia Rivera                     |
-|ReviewEntity           |Sofia Rivera                     |
+## Distribución de Responsabilidades por Entidad
+
+### **Responsable:** Anderson Bonilla
+| **Entidad** | **Descripción** |
+| :--- | :--- |
+| `UserEntity` | Gestión de usuarios base del sistema. |
+| `AdopterEntity` | Perfiles específicos para adoptantes. |
+| `MessageEntity` | Sistema de mensajería interna. |
+| `NotificationEntity` | Gestión de alertas y notificaciones. |
+
+---
+
+### **Responsable:** Sergio Moreno
+| **Entidad** | **Descripción** |
+| :--- | :--- |
+| `ShelterEntity` | Gestión de refugios y fundaciones. |
+| `VeterinarianEntity` | Perfiles de médicos veterinarios. |
+| `VetSpecialityEntity` | Catálogo de especialidades médicas. |
+| `ShelterMedia` | Galería y recursos multimedia del refugio. |
+
+---
+
+### **Responsable:** Juan David Diaz
+| **Entidad** | **Descripción** |
+| :--- | :--- |
+| `PetEntity` | Registro principal de mascotas. |
+| `PetMediaEntity` | Fotos y videos de las mascotas. |
+| `MedicalHistoryEntity` | Historias clínicas centralizadas. |
+| `MedicalEventEntity` | Eventos, citas y chequeos médicos. |
+| `VaccineEntryEntity` | Registro de esquema de vacunación. |
+
+---
+
+### **Responsable:** Karen Cabezas
+| **Entidad** | **Descripción** |
+| :--- | :--- |
+| `AdoptionRequestEntity` | Solicitudes iniciales de adopción. |
+| `AdoptionProcessEntity` | Seguimiento de las etapas de adopción. |
+| `TrialCohabitationEntity` | Gestión del periodo de prueba en hogares. |
+
+---
+
+### **Responsable:** Sofia Rivera
+| **Entidad** | **Descripción** |
+| :--- | :--- |
+| `AdoptionEntity` | Registro final de adopciones exitosas. |
+| `ReturnCaseEntity` | Gestión de casos de devolución de mascotas. |
+| `ReviewEntity` | Sistema de calificaciones y reseñas. |
