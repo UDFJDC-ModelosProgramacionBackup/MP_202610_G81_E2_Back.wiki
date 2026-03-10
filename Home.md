@@ -3,6 +3,7 @@
 ## Información del curso
 
 **Asignatura:** Modelos de Programación 020 - 81
+
 **Repositorio Back-end:** `https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E2_Back`
 
 ---
