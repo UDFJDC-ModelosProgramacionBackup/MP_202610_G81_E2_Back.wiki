@@ -79,14 +79,23 @@
 | `deleteAdoption()` |1. El id no puede ser `null`<br>2. La adopción debe existir para poder eliminarla.<br>3. Si existe, se elimina del sistema. |
 
 # ReturnCaseService()
-**REsponsable:** Sofia Rivera
+**Responsable:** Sofia Rivera
 | Método | Regla |
 | :----  | :---- |
 | createReturnCase()| 1. El objeto no puede ser ˋnullˋ<br>2. Debe existir un AdoptionProcess asociado.<br>3.La fecha de retorno no puede ser ˋnullˋ.<br>4. Se guarda el caso de retorno en la base de datos.|
 |searchReturnCase()|1. El ID no puede ser ˋnullˋ<br>2. Debe existir un ReturnCase con ese id.<br>3. Si no existe se lanza una excepción.|
 |searchReturnCases()|1. Se obtienen todos los registros de ReturnCase.<br>2. Si no existen registros se retorna una lista vacia.|
-|updateReturnCase()|1. El id no puede ser ˋnullˋ.<br>2. Debe existir un ReturnCase con ese id.<br>3. El bjeto ReturnCase recibido no puede ser null.<br>Solo se actualizan los atributos propios de retorno como fecha, razón o detalles.<br>5. Se guarda la actualización en la base de datos.|
+|updateReturnCase()|1. El id no puede ser ˋnullˋ.<br>2. Debe existir un ReturnCase con ese id.<br>3. El bjeto ReturnCase recibido no puede ser null.<br>4. Solo se actualizan los atributos propios de retorno como fecha, razón o detalles.<br>5. Se guarda la actualización en la base de datos.|
 |deleteReturnCase()|1.El id no puede ser ˋnullˋ<br>2. Debe existir un ReturnCase con ese id<br>3. Si el ReturnCase tiene relaciones dependientes no se puede eliminar.<br>4. Si no tiene dependencias se elimina el registro de la base de datos.|
+
+#ReviewService()
+**Responsable:* Sofia Rivera.
+|Método|Regla|
+|createReview()|1. El objeto Review no puede ser ˋnullˋ.<br>2. Debe existir un AdoptionProcess asociado a la Review. <br>3. La calificación o evaluación debe tener un valor válido.<br>4. Se guarda la review en la base de datos.|
+|searchReviews()|1. Se obtiene todas las reviews almacenadas.<br>2. Si no existen se retorna una lista vacía.|
+|searchReview()|1. El ID no puede ser ˋnullˋ.<br>2. Debe existir una Review con ese id.<br>3. Si no existe se lanza una excepción.|
+|updateReview()|1. El ID no puede ser ˋnullˋ.<br>2. Debe existir una Review con ese id.<br>3. El objeto Review recibido no puede ser ˋnullˋ.<br>4. Solo se actualizan los atributos propios de la Review como comentario o calificación.<br>5. Se guarda la actualización en la base de datos.|
+|deleteReview()|1. El ID no puede ser ˋnullˋ.<br>2. Debe existir una Review con ese id.<br>3. El objeto Review recibido no puede ser ˋnullˋ.<br>4. Solo se actualizan los atributos propios de la Review como comentario o calificación.<br>Se guarda la actualización en la base de datos.|
 
 # shelterService()
 **Responsable:** Sergio Moreno
