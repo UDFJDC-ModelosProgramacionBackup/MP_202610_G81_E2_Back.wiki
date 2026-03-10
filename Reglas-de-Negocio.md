@@ -89,7 +89,7 @@
 |deleteReturnCase()|1.El id no puede ser ˋnullˋ<br>2. Debe existir un ReturnCase con ese id<br>3. Si el ReturnCase tiene relaciones dependientes no se puede eliminar.<br>4. Si no tiene dependencias se elimina el registro de la base de datos.|
 
 #ReviewService()
-**Responsable:* Sofia Rivera.
+**Responsable:** Sofia Rivera.
 | Método | Regla |
 | :----- | :---- |
 | createReview() | 1. El objeto Review no puede ser ˋnullˋ.<br>2. Debe existir un AdoptionProcess asociado a la Review. <br>3. La calificación o evaluación debe tener un valor válido.<br>4. Se guarda la review en la base de datos. |
