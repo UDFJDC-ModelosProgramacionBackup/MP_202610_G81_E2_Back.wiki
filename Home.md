@@ -12,7 +12,7 @@
 
 ## Información del equipo
 
-**Nombre:** Beat a Bit Crew (BBC).
+**Nombre:** Beat a Bit Crew (BBC).<br>
 **Líder:** Sofia Rivera Fernandez.
 
 ### Integrantes
