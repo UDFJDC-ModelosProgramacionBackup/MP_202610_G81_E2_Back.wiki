@@ -73,8 +73,7 @@
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createMedicalEvent()` | 1. Cada vez que tenga problemas medicos se crea.<br>2. Cada mascota que vaya a ser adoptada genera un medicalEvent.
-<br>3. Necesita un acudiente. |
+| `createMedicalEvent()` | 1. Cada vez que tenga problemas medicos se crea.<br>2. Cada mascota que vaya a ser adoptada genera un medicalEvent.<br>3. Necesita un acudiente. |
 | `searchMedicalEvent()` | 1. Se busca con el id de la mascota.<br>2. Se buscan por fecha.|
 | `searchMedicalEvents()` |Se busca por intervalos de fechas |
 | `updateMedicalEvent()` | Se actualiza en caso de cambios en las fechas. |
