@@ -42,43 +42,55 @@
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createPet()` | |
-| `searchPet()` | |
-| `searchPets()` | |
-| `updatePet()` | |
-| `deletePet()` | |
+| `createPet()` |1. Se crea cuando llega a un shelter.
+2. No se puede crear una mascota dos veces.|
+| `searchPet()` | 1. Se busca solo por id.|
+| `searchPets()` | 1. Se puede buscar por id.
+2. Se puede buscar por las caracteristicas de la mascota (raza, edad, fecha de ingreso, duracion en el refugio, etc.).|
+| `updatePet()` | 1. Solo se puede actualizar en caso de error al ingresar datos.|
+| `deletePet()` | 1. Solo se elimina cuando muere la mascota o es adoptada.|
 
 # medicalHistoryService()
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createMedicalHistory()` | |
-| `searchMedicalHistory()` | |
-| `searchMedicalHistories()` | |
-| `updateMedicalHistory()` | |
-| `deleteMedicalHistory()` | |
+| `createMedicalHistory()` | 1. Solo puede ser creado por un veterinario.
+2. Se necesita una mascota y un evento medico para que se cree.|
+| `searchMedicalHistory()` | 1. Solo se busca por el Id de la mascota.|
+| `searchMedicalHistories()` | 1. Solo pueden aparecen las mascotas sin adopcion.
+2. Se puede buscar por fecha.
+3. Se puede buscar por raza.
+4. Se puede buscar por eded.|
+| `updateMedicalHistory()` | 1. Solo lo puede actualizar un veterinario.
+2. Solo se actualiza cuando hay eventos medicos|
+| `deleteMedicalHistory()` | 1. Solo se puede borrar la historia medica cuando se adopta a la mascota
+2. Antes de borrar, se envia una copia al adoptante.|
 
 
 # PetMediaService()
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createPetMedia()` | |
-| `searchPetMedia()` | |
-| `searchPetMedia()` | |
-| `updatePetMedia()` | |
-| `deletePetMedia()` | |
+| `createPetMedia()` | 1. Cuando se crea una mascota se crea un petMedia.
+2. El campo de imagenes es not null.
+3. Maximo 5 imagene de 30kb.|
+| `searchPetMedia()` | 1. Se busca estos campos cuando se busca esta mascota en especifico. |
+| `updatePetMedia()` | 1. Cada cierta cantidad de tiempo se actualiza la media.|
+| `deletePetMedia()` | 1. Cuando se va una mascota, tambien se elimina la media.|
 
 
 # MedicalEventService()
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createMedicalEvent()` | |
-| `searchMedicalEvent()` | |
-| `searchMedicalEvent()` | |
-| `updateMedicalEvent()` | |
-| `deleteMedicalEvent()` | |
+| `createMedicalEvent()` | 1. Cada vez que tenga problemas medicos se crea.
+2. Cada mascota que vaya a ser adoptada genera un medicalEvent.
+3. Necesita un acudiente. |
+| `searchMedicalEvent()` | 1. Se busca con el id de la mascota.
+2. Se buscan por fecha.|
+| `searchMedicalEvents()` | 1. Se busca por intervalos de fechas |
+| `updateMedicalEvent()` | 1. Se actualiza en caso de cambios en las fechas|
+| `deleteMedicalEvent()` | 1. Se elimina |
 
 
 # VaccineEntryService()
