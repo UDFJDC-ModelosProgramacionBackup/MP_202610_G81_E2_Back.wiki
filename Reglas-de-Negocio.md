@@ -42,11 +42,9 @@
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createPet()` |1. Se crea cuando llega a un shelter.
-2. No se puede crear una mascota dos veces.|
+| `createPet()` |1. Se crea cuando llega a un shelter.<br>2. No se puede crear una mascota dos veces.|
 | `searchPet()` | 1. Se busca solo por id.|
-| `searchPets()` | 1. Se puede buscar por id.
-2. Se puede buscar por las caracteristicas de la mascota (raza, edad, fecha de ingreso, duracion en el refugio, etc.).|
+| `searchPets()` | 1. Se puede buscar por id.<br>2. Se puede buscar por las caracteristicas de la mascota (raza, edad, fecha de ingreso, duracion en el refugio, etc.).|
 | `updatePet()` | 1. Solo se puede actualizar en caso de error al ingresar datos.|
 | `deletePet()` | 1. Solo se elimina cuando muere la mascota o es adoptada.|
 
@@ -71,9 +69,7 @@
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createPetMedia()` | 1. Cuando se crea una mascota se crea un petMedia.
-2. El campo de imagenes es not null.
-3. Maximo 5 imagene de 30kb.|
+| `createPetMedia()` | 1. Cuando se crea una mascota se crea un petMedia. 2. El campo de imagenes es not null. 3. Maximo 5 imagene de 30kb.|
 | `searchPetMedia()` | 1. Se busca estos campos cuando se busca esta mascota en especifico. |
 | `updatePetMedia()` | 1. Cada cierta cantidad de tiempo se actualiza la media.|
 | `deletePetMedia()` | 1. Cuando se va una mascota, tambien se elimina la media.|
@@ -89,19 +85,17 @@
 | `searchMedicalEvent()` | 1. Se busca con el id de la mascota.
 2. Se buscan por fecha.|
 | `searchMedicalEvents()` | 1. Se busca por intervalos de fechas |
-| `updateMedicalEvent()` | 1. Se actualiza en caso de cambios en las fechas|
-| `deleteMedicalEvent()` | 1. Se elimina |
+| `updateMedicalEvent()` | 1. Se actualiza en caso de cambios en las fechas. |
+| `deleteMedicalEvent()` | 1. Se elimina se cancela definitivamente.|
 
 
 # VaccineEntryService()
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createVaccineEntry()` | |
-| `searchVaccineEntry()` | |
-| `searchVaccineEntry()` | |
-| `updateVaccineEntry()` | |
-| `deleteVaccineEntry()` | |
+| `createVaccineEntry()` | 1. Se crea cuando se vacuna a una mascota.|
+| `searchVaccineEntry()` | 1. Se busca por el id de la mascota.|
+| `searchVaccineEntries()` |1. Se busca a las mascotas que les faltan las vacunas. |
 
 # adoptionRequestService()
 **Responsable:** Karen Cabezas
