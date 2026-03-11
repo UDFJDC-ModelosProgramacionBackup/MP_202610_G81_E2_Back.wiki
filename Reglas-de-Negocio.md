@@ -52,24 +52,18 @@
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createMedicalHistory()` | 1. Solo puede ser creado por un veterinario.
-2. Se necesita una mascota y un evento medico para que se cree.|
+| `createMedicalHistory()` | 1. Solo puede ser creado por un veterinario.<br>2. Se necesita una mascota y un evento medico para que se cree.|
 | `searchMedicalHistory()` | 1. Solo se busca por el Id de la mascota.|
-| `searchMedicalHistories()` | 1. Solo pueden aparecen las mascotas sin adopcion.
-2. Se puede buscar por fecha.
-3. Se puede buscar por raza.
-4. Se puede buscar por eded.|
-| `updateMedicalHistory()` | 1. Solo lo puede actualizar un veterinario.
-2. Solo se actualiza cuando hay eventos medicos|
-| `deleteMedicalHistory()` | 1. Solo se puede borrar la historia medica cuando se adopta a la mascota
-2. Antes de borrar, se envia una copia al adoptante.|
+| `searchMedicalHistories()` | 1. Solo pueden aparecen las mascotas sin adopcion.<br>2. Se puede buscar por fecha.<br>3. Se puede buscar por raza.<br>4. Se puede buscar por eded.|
+| `updateMedicalHistory()` | 1. Solo lo puede actualizar un veterinario.<br>2. Solo se actualiza cuando hay eventos medicos|
+| `deleteMedicalHistory()` | 1. Solo se puede borrar la historia medica cuando se adopta a la mascota<br>2. Antes de borrar, se envia una copia al adoptante.|
 
 
 # PetMediaService()
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createPetMedia()` | 1. Cuando se crea una mascota se crea un petMedia. 2. El campo de imagenes es not null. 3. Maximo 5 imagene de 30kb.|
+| `createPetMedia()` | 1. Cuando se crea una mascota se crea un petMedia.<br>2. El campo de imagenes es not null.<br>3. Maximo 5 imagene de 30kb.|
 | `searchPetMedia()` | 1. Se busca estos campos cuando se busca esta mascota en especifico. |
 | `updatePetMedia()` | 1. Cada cierta cantidad de tiempo se actualiza la media.|
 | `deletePetMedia()` | 1. Cuando se va una mascota, tambien se elimina la media.|
@@ -79,11 +73,9 @@
 **Responsable:** Juan David Diaz
 | Método | Regla |
 | :--- | :--- |
-| `createMedicalEvent()` | 1. Cada vez que tenga problemas medicos se crea.
-2. Cada mascota que vaya a ser adoptada genera un medicalEvent.
-3. Necesita un acudiente. |
-| `searchMedicalEvent()` | 1. Se busca con el id de la mascota.
-2. Se buscan por fecha.|
+| `createMedicalEvent()` | 1. Cada vez que tenga problemas medicos se crea.<br>2. Cada mascota que vaya a ser adoptada genera un medicalEvent.
+<br>3. Necesita un acudiente. |
+| `searchMedicalEvent()` | 1. Se busca con el id de la mascota.<br>2. Se buscan por fecha.|
 | `searchMedicalEvents()` | 1. Se busca por intervalos de fechas |
 | `updateMedicalEvent()` | 1. Se actualiza en caso de cambios en las fechas. |
 | `deleteMedicalEvent()` | 1. Se elimina se cancela definitivamente.|
