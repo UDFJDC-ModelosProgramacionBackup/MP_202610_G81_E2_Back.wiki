@@ -98,6 +98,28 @@
 | `updateAdoptionRequest()` | Permite actualizar la informacion de una solicitud de adopción, como el estado(APROVED Ó REJECTED) o datos relacionados con la solicitud.|
 | `deleteAdoptionRequest()` | Elimina una solicitud de adopcion del sistema unicamnete si aun no ha sido aprovada ni asociada a un proceso de adopción.|
 
+#adoptionProcess()
+**Responsable:** Karen Cabezas
+| Método | Regla |
+| :--- | :--- | 
+| `createAdoptionProcess()` | Crea un proceso de adopción cuando una solicitud de adopción es aprobada. Se registra la fecha de creación y el estado inicial del proceso.|
+| `searchAdoptionProcess()` | Busca un proceso de adopción utilizando su identificador y retorna su información.|
+| `searchAdoptionProcess()`| Obtiene todos los procesos de adopción registrados en el sistema.|
+| `updateAdoptionProcess()` | Permita actualizar el estado del proceso de adopción,por ejemplo IN_TRIAL, COMPLETED o CANCELLED.|
+| `deleteAdoptionProcess()` | Elimina el proceso de adopción so0lo si el periodo de prueba no ha iniciado o si la adopción no ha sido finalizada.|
+
+#TrialCohabitation()
+**Responsable:** Karen Cabezas
+| Metodo | Regla |
+| :--- | :--- |
+| `createTrialCohabitation()` | Crea un nuevo periodo de convivencia de prueba entre el adoptante y la mascota. Se registra la fecha de inicio del periodo de prueba.|
+| `searchTrialCohabitation()` | Busca un periodo de convivencia utilizando su identificador (ID) y retorna su información si existe.|
+| `searchTrialCohabitation()`| Obtiene todos los periodos de convivencia registrados en el sistema.|
+| `updateTrialCohabitation()` | Permite actualizar información del periodo de prueba, como notas.  periódicas o el estado del periodo mientras este activo. |
+| `deleteTrialCohabitation()` | Elimina un periodo de convivencia del sistema solo si el proceso de adopción asociado no ha sido finalizado. |
+
+
+
 # adoptionService()
 **Responsable:** Sofia Rivera
 | Método | Regla |
