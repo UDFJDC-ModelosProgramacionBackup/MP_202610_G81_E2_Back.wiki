@@ -98,8 +98,8 @@
 | `updateAdoptionRequest()` | Permite actualizar la informacion de una solicitud de adopción, como el estado(APROVED Ó REJECTED) o datos relacionados con la solicitud.|
 | `deleteAdoptionRequest()` | Elimina una solicitud de adopcion del sistema unicamnete si aun no ha sido aprovada ni asociada a un proceso de adopción.|
 
-#adoptionProcess()
-**Responsable:** Karen Cabezas
+# adoptionProcess()
+** Responsable: ** Karen Cabezas
 | Método | Regla |
 | :--- | :--- | 
 | `createAdoptionProcess()` | Crea un proceso de adopción cuando una solicitud de adopción es aprobada. Se registra la fecha de creación y el estado inicial del proceso.|
@@ -108,8 +108,8 @@
 | `updateAdoptionProcess()` | Permita actualizar el estado del proceso de adopción,por ejemplo IN_TRIAL, COMPLETED o CANCELLED.|
 | `deleteAdoptionProcess()` | Elimina el proceso de adopción so0lo si el periodo de prueba no ha iniciado o si la adopción no ha sido finalizada.|
 
-#TrialCohabitation()
-**Responsable:** Karen Cabezas
+# TrialCohabitation()
+** Responsable: ** Karen Cabezas
 | Metodo | Regla |
 | :--- | :--- |
 | `createTrialCohabitation()` | Crea un nuevo periodo de convivencia de prueba entre el adoptante y la mascota. Se registra la fecha de inicio del periodo de prueba.|
