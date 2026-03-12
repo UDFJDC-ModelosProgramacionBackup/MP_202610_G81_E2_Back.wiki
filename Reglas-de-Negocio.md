@@ -99,7 +99,7 @@
 | `deleteAdoptionRequest()` | Elimina una solicitud de adopcion del sistema unicamnete si aun no ha sido aprovada ni asociada a un proceso de adopción.|
 
 # adoptionProcess()
-** Responsable: ** Karen Cabezas
+**Responsable:** Karen Cabezas
 | Método | Regla |
 | :--- | :--- | 
 | `createAdoptionProcess()` | Crea un proceso de adopción cuando una solicitud de adopción es aprobada. Se registra la fecha de creación y el estado inicial del proceso.|
@@ -109,7 +109,7 @@
 | `deleteAdoptionProcess()` | Elimina el proceso de adopción so0lo si el periodo de prueba no ha iniciado o si la adopción no ha sido finalizada.|
 
 # TrialCohabitation()
-** Responsable: ** Karen Cabezas
+**Responsable:** Karen Cabezas
 | Metodo | Regla |
 | :--- | :--- |
 | `createTrialCohabitation()` | Crea un nuevo periodo de convivencia de prueba entre el adoptante y la mascota. Se registra la fecha de inicio del periodo de prueba.|
