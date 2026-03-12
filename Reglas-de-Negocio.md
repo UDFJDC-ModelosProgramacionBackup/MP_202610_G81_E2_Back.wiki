@@ -92,11 +92,11 @@
 **Responsable:** Karen Cabezas
 | Método | Regla |
 | :--- | :--- |
-| `createAdoptionRequest()` | |
-| `searchAdoptionRequest()` | |
-| `searchAdoptionRequests()` | |
-| `updateAdoptionRequest()` | |
-| `deleteAdoptionRequest()` | |
+| `createAdoptionRequest()` | Crea una nueva solicitud de adopción para una mascota específica. La solicitud se registra con la fecha actual y con el estado inicial PENDING. Solo puede crearse si la mascota está disponible para adopción. |
+| `searchAdoptionRequest()` | Busca una solicitud de adopción utilizando su identificador (id) y retorna la información de la solicitud si existe.|
+| `searchAdoptionRequests()` |Obtiene todas las solicitudes de adopción registradas en el sistema. También pueden filtrarse por adoptante o por mascota.|
+| `updateAdoptionRequest()` | Permite actualizar la informacion de una solicitud de adopción, como el estado(APROVED Ó REJECTED) o datos relacionados con la solicitud.|
+| `deleteAdoptionRequest()` | Elimina una solicitud de adopcion del sistema unicamnete si aun no ha sido aprovada ni asociada a un proceso de adopción.|
 
 # adoptionService()
 **Responsable:** Sofia Rivera
