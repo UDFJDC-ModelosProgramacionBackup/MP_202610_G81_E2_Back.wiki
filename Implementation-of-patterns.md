@@ -154,19 +154,3 @@ La implementación de este patrón busca:
 - Proporcionar un punto de acceso único para componentes que dependen de estos datos.
 
 En aplicaciones desarrolladas con frameworks como Spring, muchos servicios ya funcionan bajo un modelo similar al Singleton, lo que facilita la aplicación de este patrón.
-
----
-
-# Conclusión
-
-La aplicación de los patrones **Chain of Responsibility**, **Strategy**, **Observer**, **Builder** y **Singleton** responde a necesidades reales dentro del sistema de adopción de mascotas.
-
-Cada patrón permite abordar diferentes aspectos del diseño del sistema:
-
-- **Chain of Responsibility** mejora la organización de las validaciones.
-- **Strategy** permite gestionar comportamientos que dependen del estado de un proceso.
-- **Observer** facilita la reacción automática a eventos importantes dentro del sistema.
-- **Builder** simplifica la creación de objetos complejos con múltiples atributos.
-- **Singleton** centraliza configuraciones o reglas globales del sistema.
-
-En conjunto, estos patrones contribuyen a una arquitectura más modular, extensible y fácil de mantener, reduciendo el acoplamiento entre componentes y promoviendo una mejor separación de responsabilidades dentro del proyecto.
