@@ -27,7 +27,7 @@
 ---
 
 ## Desarrollo del Proyecto
-* [Documentación técnica del Proyecto](Proyecto)
+* [Documentación Técnica del Proyecto](Proyecto)
 * [Implementacion Patrones de Diseño](Implementación-de-los-Patrones)
 
 ---
