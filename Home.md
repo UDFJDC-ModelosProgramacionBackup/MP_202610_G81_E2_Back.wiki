@@ -28,7 +28,7 @@
 
 ## Desarrollo del Proyecto
 * [Documentación técnica del Proyecto](Proyecto)
-* [Implementation of patterns](Implementacion Patrones de diseño)
+* [Implementacion Patrones de diseño](Implementation of patterns)
 
 ---
 
