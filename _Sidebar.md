@@ -13,6 +13,7 @@
 ### Desarrollo
 * [[Proyecto]]
 * [[Reglas de Negocio]]
+* [[Implementation of patterns]]
 
 ---
 
