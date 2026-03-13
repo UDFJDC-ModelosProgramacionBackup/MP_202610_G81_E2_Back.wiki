@@ -6,19 +6,19 @@
 | `createUser()` | 1. No se puede crear un usuario sin nombre.<br>2. No se puede crear un usuario sin correo.<br>3. El correo debe ser único en el sistema.<br>4. No se puede crear un usuario sin contraseña. |
 | `searchUser()` | 1. Solo se busca por el id del usuario.<br>2. El usuario debe existir. |
 | `searchUsers()` | 1. Se listan todos los usuarios registrados.<br>2. Se puede filtrar por nombre.<br>3. Se puede filtrar por correo. |
-| `updateUser()` | 1. Solo se puede actualizar un usuario si existe.<br>2. No se puede actualizar con correo repetido.<br>3. Solo se actualizan datos válidos y no vacíos. |
-| `deleteUser()` | 1. Solo se puede eliminar un usuario si existe.<br>2. No se puede eliminar si tiene mensajes o notificaciones asociadas activas. |
+| `updateUser()` | 1. Solo se puede actualizar un usuario si existe.<br>2. No se puede actualizar con un correo repetido.<br>3. Solo se actualizan datos válidos y no vacíos. |
+| `deleteUser()` | 1. Solo se puede eliminar un usuario si existe.<br>2. No se puede eliminar si tiene asociaciones activas que afecten la integridad del sistema. |
 
 # adopterService()
 **Responsable:** Anderson Bonilla
 
 | Método | Regla |
 | :--- | :--- |
-| `createAdopter()` | 1. No se puede crear un adoptante sin los datos básicos del usuario.<br>2. El correo del adoptante debe ser único.<br>3. El adoptante debe tener información de contacto válida. |
+| `createAdopter()` | 1. No se puede crear un adoptante sin los datos básicos del usuario.<br>2. El correo del adoptante debe ser único en el sistema.<br>3. El adoptante debe tener información de contacto válida. |
 | `searchAdopter()` | 1. Solo se busca por el id del adoptante.<br>2. El adoptante debe existir. |
 | `searchAdopters()` | 1. Se listan todos los adoptantes registrados.<br>2. Se puede filtrar por nombre.<br>3. Se puede filtrar por correo.<br>4. Se puede filtrar por estado. |
-| `updateAdopter()` | 1. Solo se puede actualizar un adoptante si existe.<br>2. No se puede actualizar con correo repetido.<br>3. Solo se actualizan datos válidos y no vacíos. |
-| `deleteAdopter()` | 1. Solo se puede eliminar un adoptante si existe.<br>2. No se puede eliminar si tiene procesos de adopción activos o asociaciones obligatorias. |
+| `updateAdopter()` | 1. Solo se puede actualizar un adoptante si existe.<br>2. No se puede actualizar con un correo repetido.<br>3. Solo se actualizan datos válidos y no vacíos. |
+| `deleteAdopter()` | 1. Solo se puede eliminar un adoptante si existe.<br>2. No se puede eliminar si tiene solicitudes o procesos de adopción activos. |
 
 # messageService()
 **Responsable:** Anderson Bonilla
@@ -28,8 +28,8 @@
 | `createMessage()` | 1. No se puede crear un mensaje sin contenido.<br>2. Todo mensaje debe tener remitente y destinatario.<br>3. El remitente y el destinatario deben existir. |
 | `searchMessage()` | 1. Solo se busca por el id del mensaje.<br>2. El mensaje debe existir. |
 | `searchMessages()` | 1. Se listan todos los mensajes registrados.<br>2. Se puede filtrar por remitente.<br>3. Se puede filtrar por destinatario.<br>4. Se puede filtrar por fecha. |
-| `updateMessage()` | 1. Solo se puede actualizar un mensaje si existe.<br>2. No se puede actualizar con contenido vacío.<br>3. Solo se pueden modificar campos permitidos, como el estado de lectura. |
-| `deleteMessage()` | 1. Solo se puede eliminar un mensaje si existe.<br>2. No se puede eliminar si la política del sistema exige conservar el historial. |
+| `updateMessage()` | 1. Solo se puede actualizar un mensaje si existe.<br>2. No se puede actualizar con contenido vacío.<br>3. Solo se actualizan campos permitidos, como el estado de lectura. |
+| `deleteMessage()` | 1. Solo se puede eliminar un mensaje si existe.<br>2. Solo se elimina si no afecta la trazabilidad o las reglas de conservación del historial. |
 
 # notificationService()
 **Responsable:** Anderson Bonilla
@@ -39,8 +39,8 @@
 | `createNotification()` | 1. No se puede crear una notificación sin contenido.<br>2. Toda notificación debe estar asociada a un usuario.<br>3. El usuario destinatario debe existir. |
 | `searchNotification()` | 1. Solo se busca por el id de la notificación.<br>2. La notificación debe existir. |
 | `searchNotifications()` | 1. Se listan todas las notificaciones registradas.<br>2. Se puede filtrar por usuario.<br>3. Se puede filtrar por estado de lectura.<br>4. Se puede filtrar por fecha. |
-| `updateNotification()` | 1. Solo se puede actualizar una notificación si existe.<br>2. No se puede actualizar con contenido vacío.<br>3. Solo se pueden modificar campos permitidos, como el estado de lectura. |
-| `deleteNotification()` | 1. Solo se puede eliminar una notificación si existe.<br>2. No se puede eliminar si el sistema requiere conservar trazabilidad. |
+| `updateNotification()` | 1. Solo se puede actualizar una notificación si existe.<br>2. No se puede actualizar con contenido vacío.<br>3. Solo se actualizan campos permitidos, como el estado de lectura. |
+| `deleteNotification()` | 1. Solo se puede eliminar una notificación si existe.<br>2. Solo se elimina si no afecta la trazabilidad del sistema. |
 
 # petService()
 **Responsable:** Juan David Diaz
