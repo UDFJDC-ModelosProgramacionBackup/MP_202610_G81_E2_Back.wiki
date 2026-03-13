@@ -2,7 +2,15 @@
 **Responsable:** Anderson Bonilla
 | Método | Regla |
 | :--- | :--- |
-| `createUser()` | |
+| `createUser()` |No se puede crear un usuario con nombre nulo o vacío.
+
+No se puede crear un usuario con correo nulo o vacío.
+
+No se puede crear un usuario con correo inválido.
+
+No se puede crear un usuario si ya existe otro con el mismo correo.
+
+No se puede crear un usuario con contraseña nula o vacía. |
 | `searchUser()` | |
 | `searchUsers()` | |
 | `updateUser()` | |
